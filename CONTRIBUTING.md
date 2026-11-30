@@ -27,6 +27,10 @@ $ xcodebuild -project HealthExport.xcodeproj -scheme HealthExport \
 The gate checks that the catalog matches the installed SDK, that SwiftLint is
 happy, and that no source file has grown past 1500 lines.
 
+CI runs the same checks except the catalog, and no build or tests: the hosted
+macOS images do not carry Xcode 27 yet. Run both commands above before opening a
+pull request.
+
 ## The icon
 
 `Resources/AppIcon.icon` is an Icon Composer document. The background is a

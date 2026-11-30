@@ -5,49 +5,32 @@ on:
     branches: [main]
   pull_request:
 
+# note: the app targets iOS 27, and the hosted macOS images carry Xcode 26.6 at
+# most, so CI runs every check that does not need the iOS 27 SDK. The catalog
+# check, the build and the tests run locally through scripts/quality_gate.sh
+# and xcodebuild test (CONTRIBUTING.md). Add a build-and-test job back once a
+# hosted image ships Xcode 27.
 jobs:
-  test:
+  checks:
     # Hosted arm64 macOS runners never picked a job up for this account; the
-    # Intel image did.
+    # Intel image does.
     runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
 
-      # The type catalog is generated from a specific SDK's headers, and the
-      # gate fails when the committed file and the installed SDK disagree.
-      # Pinning the toolchain is what makes that check mean anything here.
-      - uses: maxim-lobanov/setup-xcode@v1
-        with:
-          xcode-version: '27.0'
+      - name: Install SwiftLint
+        run: brew install swiftlint
 
-      - name: Install tools
-        run: brew install xcodegen swiftlint
+      - name: Every string the interface shows has a translation
+        run: python3 scripts/make_localizations.py --check
 
-      - name: Signing identity
-        # Simulator builds are not signed, so an empty team is enough. The
-        # real file is never committed.
+      - name: The store listing is inside the App Store limits
+        run: python3 scripts/aso.py --check > /dev/null
+
+      - name: SwiftLint
+        run: swiftlint lint --config .swiftlint.yml --quiet
+
+      - name: No source file past 1500 lines
         run: |
-          {
-            echo "DEVELOPMENT_TEAM = "
-            echo "PRODUCT_BUNDLE_IDENTIFIER = com.example.healthexport"
-            echo "EXPORT_PROFILE = "
-          } > Config.xcconfig
-
-      - name: Generate the project
-        run: xcodegen generate
-
-      - name: Quality gate
-        run: scripts/quality_gate.sh
-
-      # The image carries runtimes older than the deployment target, and a
-      # simulator on one of those is not an eligible destination.
-      - name: Pick a simulator
-        run: echo "SIMULATOR=$(scripts/ci_simulator.py)" >> "$GITHUB_ENV"
-
-      - name: Test
-        run: |
-          xcodebuild test \
-            -project HealthExport.xcodeproj \
-            -scheme HealthExport \
-            -destination "id=$SIMULATOR" \
-            CODE_SIGNING_ALLOWED=NO
+          find Sources Tests -type f -name '*.swift' -exec wc -l {} + \
+            | awk '$2 != "total" && $1 > 1500 { print "too long:", $2, $1; bad = 1 } END { exit bad }'
