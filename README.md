@@ -96,7 +96,7 @@ Everything the Health app stores and HealthKit lets an app read, including:
 | **NDJSON** | One file per type, one sample per line. Any line reads without the ones around it, so a partial export is still a usable one. |
 | **CSV** | One file per type, plus ECG traces and GPS routes in their own files. |
 | **XML** | The element and attribute names Apple's `export.xml` uses, for tools already written against it. |
-| **SQLite** | Daily totals in the [`healthkit-rs`](https://github.com/itsnex1s/healthkit-rs) schema. |
+| **SQLite** | Daily totals in the [`healthkit-rs`](https://github.com/jutsustudio/healthkit-rs) schema. |
 
 All four are written in a single pass over the data.
 
@@ -266,8 +266,10 @@ follow [`SECURITY.md`](SECURITY.md) rather than opening a public issue.
 
 ## Related
 
-- [`healthkit-rs`](https://github.com/itsnex1s/healthkit-rs) — the schema the
-  SQLite output follows.
+- [`healthkit-rs`](https://github.com/jutsustudio/healthkit-rs): a Rust CLI
+  that converts the Health app's own `export.zip` into SQLite. Health Export's
+  SQLite output uses the same schema, so queries written for one work on the
+  other.
 
 ## Licence
 
