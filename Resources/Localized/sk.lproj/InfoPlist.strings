@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export číta údaje zo Zdravia, aby ich mohla uložiť do súborov, ktoré vám ostanú. Nikam sa nič neposiela – export zostáva v tomto zariadení, kým ho sami nepresuniete.";
+"NSHealthUpdateUsageDescription" = "Health Export nikdy nezapisuje do Zdravia. Iba číta, aby mohla uložiť vaše údaje do súborov.";

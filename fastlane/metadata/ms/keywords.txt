@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,data,backup,arkib,sejarah,denyut,jantung,ekg,senaman,gps,rekod

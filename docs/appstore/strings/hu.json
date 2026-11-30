@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Minden minta, minden évből",
+      "title": "Minden adatod,\n*hiánytalanul*",
+      "stats": [
+        {
+          "value": "2,79 millió",
+          "label": "minta, egy telefon"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "kiírva, hiba nélkül"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Négy formátum,\n*egy* menetben",
+      "pills": [
+        "Táblázatban nyílik",
+        "Lekérdezésre kész"
+      ]
+    },
+    {
+      "eyebrow": "Minden típus, nem válogatás",
+      "title": "*190* féle\nmérés",
+      "pills": [
+        "Alvási fázisok",
+        "EKG-görbék",
+        "Pulzus"
+      ]
+    },
+    {
+      "eyebrow": "Edzések, útvonalak, gyűrűk",
+      "title": "Semmi sem\n*marad ki*",
+      "pills": [
+        "GPS-útvonalak",
+        "Tevékenységgyűrűk"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Mentés\n*magától*",
+      "pills": [
+        "Naponta egyszer",
+        "Jelszó a kulcskarikán"
+      ]
+    }
+  ]
+}

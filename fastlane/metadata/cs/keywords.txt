@@ -1,0 +1,1 @@
+healthkit,zálohování,ekg,hrv,trénink,sqlite,xml,webdav,nextcloud,archiv,srdce,fitness,gps,krokoměr

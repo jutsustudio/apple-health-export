@@ -1,0 +1,1 @@
+De export in Gezondheid loopt vast bij grote bibliotheken. Deze leest per pagina en bewaart elke meting: slaap, workouts, hartslag, ECG. Geen account, geen server.

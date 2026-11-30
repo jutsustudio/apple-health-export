@@ -1,0 +1,10 @@
+// Copy to Config.xcconfig and fill in your own. The real file is not tracked.
+//
+// DEVELOPMENT_TEAM is the ten-character team identifier from
+// developer.apple.com; PRODUCT_BUNDLE_IDENTIFIER has to be one you own.
+
+DEVELOPMENT_TEAM = ABCDE12345
+PRODUCT_BUNDLE_IDENTIFIER = com.example.healthexport
+
+// Name of the App Store provisioning profile used for Release archives.
+EXPORT_PROFILE = YourApp App Store

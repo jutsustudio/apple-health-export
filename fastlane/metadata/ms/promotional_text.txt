@@ -1,0 +1,1 @@
+Eksport terbina dalam Kesihatan menyerah pada data besar. Apl ini membaca muka demi muka dan menyimpan setiap rekod: tidur, senaman, denyut jantung, EKG. Tanpa akaun.

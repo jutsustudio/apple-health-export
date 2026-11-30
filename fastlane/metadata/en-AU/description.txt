@@ -1,0 +1,25 @@
+The Health app holds years of your life. Getting it out is the problem.
+
+The built-in export builds one enormous XML file in a single pass, and on a large library the process is stopped before it finishes. What comes back ends mid-sentence, missing whatever was written last — usually sleep, workouts, heart rate variability and the activity rings.
+
+This reads the same data in small pages and writes each one to disk immediately. Memory never grows, so the size of your library stops mattering. One phone, five and a half years, 2.8 million samples, 1.3 GB written without trouble.
+
+CHOOSE A FORMAT
+• NDJSON — one file per type, one sample per line
+• CSV — opens in Numbers, Excel or anything else
+• XML — the same element names the Health app's own export uses
+• SQLite — daily totals, ready to query
+
+ONLY WHAT CHANGED
+The first run reads everything. Every run after it reads only what arrived since, and knows what was deleted — something the built-in export cannot express at all. You can also stop at a date instead of reading the whole library.
+
+SEND IT SOMEWHERE ON ITS OWN
+Point it at a WebDAV folder — Nextcloud, or anything else that speaks it — and a copy goes out about once a day and is removed from the phone once it has arrived. Old exports can be pruned to the newest few, because a full run is well over a gigabyte.
+
+EVERY TYPE, NOT A SHORTLIST
+Steps, heart rate, sleep stages, workouts with their GPS tracks, electrocardiograms including the full voltage trace, blood pressure kept as pairs, the activity rings, nutrition, symptoms, audiograms. Around 190 kinds of measurement, taken from the system itself rather than a hand-written list. The app can also check which of them actually hold anything, which for most people is a small fraction.
+
+YOUR DATA STAYS YOURS
+No account. No analytics. No server in the middle. The export lands in Files and goes wherever you send it: AirDrop, iCloud Drive, or straight to your own folder. The password lives in the keychain.
+
+Requires iOS 27.

@@ -1,0 +1,1 @@
+healthkit,copie,rezervă,date,ecg,ekg,hrv,antrenament,sqlite,xml,webdav,nextcloud,arhivă,inimă,gps

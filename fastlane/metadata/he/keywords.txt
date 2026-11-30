@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,גיבוי,נתונים,ארכיון,היסטוריה,דופק,לב,אקג,ecg,אימון,כושר,gps

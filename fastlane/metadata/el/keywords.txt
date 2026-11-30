@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,αντίγραφο,ασφαλείας,ιστορικό,σφυγμός,καρδιά,ηκγ,προπόνηση,gps

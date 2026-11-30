@@ -1,0 +1,25 @@
+Sağlık uygulamasında hayatının yılları duruyor. Sorun, onları oradan çıkarmak.
+
+Yerleşik dışa aktarma tek seferde devasa tek bir XML dosyası kuruyor ve büyük bir kitaplıkta işlem bitmeden durduruluyor. Geri gelen şey cümlenin ortasında kesiliyor ve en son yazılanlar eksik kalıyor: genellikle uyku, antrenmanlar, nabız değişkenliği ve hareket halkaları.
+
+Bu uygulama aynı verileri küçük sayfalar halinde okur ve her sayfayı hemen diske yazar. Bellek büyümez, dolayısıyla kitaplığının boyutu önemli olmaktan çıkar. Tek telefon, beş buçuk yıl, 2,8 milyon ölçüm, 1,3 GB tek bir takılma olmadan yazıldı.
+
+BİR BİÇİM SEÇ
+• NDJSON — her tür için bir dosya, her satırda bir ölçüm
+• CSV — Numbers, Excel ya da başka her şeyde açılır
+• XML — Sağlık uygulamasının kendi dışa aktarımındaki öğe adlarının aynısı
+• SQLite — günlük toplamlar, sorgulanmaya hazır
+
+YALNIZCA DEĞİŞENLER
+İlk çalıştırma her şeyi okur. Sonraki her çalıştırma yalnızca o zamandan beri geleni okur ve nelerin silindiğini bilir — yerleşik biçimin ifade bile edemediği bir şey. İstersen kitaplığın tamamını okumak yerine bir tarihte durabilirsin.
+
+KENDİ KENDİNE GÖNDERSİN
+Bir WebDAV klasörü göster — Nextcloud ya da bu dili konuşan başka herhangi bir şey — ve günde bir kez kopya yola çıksın, ulaştığında telefondan silinsin. Eski dışa aktarımlar en yeni birkaçına indirilebilir, çünkü tam bir çalıştırma bir gigabaytı rahatça geçer.
+
+HER TÜR, SEÇME BİR LİSTE DEĞİL
+Adımlar, nabız, uyku evreleri, GPS izleriyle birlikte antrenmanlar, tam voltaj eğrisiyle elektrokardiyogramlar, çiftler halinde tutulan tansiyon, hareket halkaları, beslenme, belirtiler, odyogramlar. Yaklaşık 190 çeşit ölçüm, elle yazılmış bir liste yerine sistemin kendisinden alınıyor. Uygulama bunların hangilerinde gerçekten bir şey olduğunu da kontrol edebilir; çoğu insanda bu küçük bir bölüm.
+
+VERİLERİN SENİN KALIR
+Hesap yok. Analitik yok. Arada sunucu yok. Dışa aktarma Dosyalar'a iner ve gönderdiğin yere gider: AirDrop, iCloud Drive ya da doğrudan kendi klasörüne. Parola anahtar zincirinde yaşar.
+
+iOS 27 gerektirir.

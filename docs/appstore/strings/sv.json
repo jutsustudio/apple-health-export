@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Varje värde, varje år",
+      "title": "All din data,\n*komplett*",
+      "stats": [
+        {
+          "value": "2,79 milj.",
+          "label": "värden, en telefon"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "skrivet, ingen krasch"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Fyra format,\n*ett* svep",
+      "pills": [
+        "Öppnas i kalkylblad",
+        "Redo för frågor"
+      ]
+    },
+    {
+      "eyebrow": "Alla typer, inte ett urval",
+      "title": "*190* sorters\nmätvärden",
+      "pills": [
+        "Sömnfaser",
+        "EKG-kurvor",
+        "Puls"
+      ]
+    },
+    {
+      "eyebrow": "Träning, rutter, ringar",
+      "title": "Inget lämnas\n*kvar*",
+      "pills": [
+        "GPS-spår",
+        "Aktivitetsringar"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Backar upp\n*av sig själv*",
+      "pills": [
+        "En gång om dagen",
+        "Lösen i nyckelringen"
+      ]
+    }
+  ]
+}

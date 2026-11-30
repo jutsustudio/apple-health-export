@@ -1,0 +1,1 @@
+Las exportaciones se ven y se borran desde la app, y una copia puede ir a tu servidor cada día. El pulso ahora se exporta en latidos por minuto.

@@ -1,0 +1,1 @@
+La exportación integrada de Salud se rinde con bibliotecas grandes. Esta lee tus datos por páginas y guarda cada muestra: sueño, entrenos, pulso, ECG. Sin cuenta.

@@ -1,0 +1,1 @@
+A exportação nativa da Saúde desiste em bibliotecas grandes. Esta lê seus dados por páginas e guarda cada amostra: sono, treinos, batimentos, ECG. Sem conta nem servidor.

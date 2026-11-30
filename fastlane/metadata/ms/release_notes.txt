@@ -1,0 +1,1 @@
+Hasil eksport boleh dilihat dan dipadam dalam aplikasi, dan satu salinan boleh dihantar ke pelayan anda sendiri setiap hari. Denyut jantung kini dieksport dalam denyut seminit.

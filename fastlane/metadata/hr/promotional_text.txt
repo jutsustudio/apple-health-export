@@ -1,0 +1,1 @@
+Ugrađeni izvoz iz Zdravlja odustaje kod velikih knjižnica. Ovaj čita podatke stranicu po stranicu i čuva sve: san, treninge, puls, EKG. Bez računa i poslužitelja.

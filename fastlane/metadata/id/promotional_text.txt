@@ -1,0 +1,1 @@
+Ekspor bawaan Kesehatan menyerah pada data yang besar. Aplikasi ini membaca per halaman dan menyimpan setiap catatan: tidur, olahraga, detak jantung, EKG. Tanpa akun.

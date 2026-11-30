@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Chaque mesure, chaque année",
+      "title": "Votre Santé,\n*au complet*",
+      "stats": [
+        {
+          "value": "2,79 M",
+          "label": "mesures, un cellulaire"
+        },
+        {
+          "value": "1,3 Go",
+          "label": "écrits, sans planter"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Quatre formats\nen *une* passe",
+      "pills": [
+        "S’ouvre en tableur",
+        "Prêt à interroger"
+      ]
+    },
+    {
+      "eyebrow": "Tous les types, sans tri",
+      "title": "*190* types\nde mesures",
+      "pills": [
+        "Phases de sommeil",
+        "Tracés ECG",
+        "Fréquence cardiaque"
+      ]
+    },
+    {
+      "eyebrow": "Entraînements, tracés, anneaux",
+      "title": "Rien n’est\n*oublié*",
+      "pills": [
+        "Tracés GPS",
+        "Anneaux d’activité"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Sauvegarde\n*toute seule*",
+      "pills": [
+        "Une fois par jour",
+        "Dans le trousseau"
+      ]
+    }
+  ]
+}

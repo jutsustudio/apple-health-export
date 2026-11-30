@@ -1,0 +1,32 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Cada muestra, cada año",
+      "title": "Toda tu\nSalud, *entera*",
+      "stats": [
+        {"value": "2,79 M", "label": "muestras, un teléfono"},
+        {"value": "1,3 GB", "label": "escritos, sin fallos"}
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "4 formatos,\n*una* pasada",
+      "pills": ["Para hojas de cálculo", "Listo para consultas"]
+    },
+    {
+      "eyebrow": "Todos los tipos, sin recortes",
+      "title": "*190* tipos\nde medición",
+      "pills": ["Fases del sueño", "Trazados de ECG", "Frecuencia cardiaca"]
+    },
+    {
+      "eyebrow": "Entrenos, rutas, anillos",
+      "title": "No se queda\n*nada* fuera",
+      "pills": ["Rutas GPS", "Anillos de actividad"]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Copia sin\n*tocar nada*",
+      "pills": ["Una vez al día", "Clave en el llavero"]
+    }
+  ]
+}

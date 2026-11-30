@@ -1,0 +1,1 @@
+As exportações aparecem e podem ser apagadas dentro do aplicativo, e uma cópia pode ir todo dia para o seu servidor. Os batimentos agora saem em batidas por minuto.

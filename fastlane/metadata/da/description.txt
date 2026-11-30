@@ -1,0 +1,25 @@
+Sundhed rummer år af dit liv. Problemet er at få dem ud igen.
+
+Den indbyggede eksport bygger én enorm XML-fil i ét træk, og på et stort bibliotek bliver processen stoppet, før den bliver færdig. Det, du får tilbage, slutter midt i en sætning uden det, der blev skrevet sidst: som regel søvn, træning, pulsvariation og aktivitetsringene.
+
+Denne app læser de samme data i små sider og skriver hver enkelt til disken med det samme. Hukommelsen vokser ikke, så størrelsen på dit bibliotek holder op med at betyde noget. Én telefon, fem et halvt år, 2,8 millioner målinger, 1,3 GB skrevet uden besvær.
+
+VÆLG ET FORMAT
+• NDJSON — én fil pr. type, én måling pr. linje
+• CSV — åbner i Numbers, Excel eller hvad som helst andet
+• XML — de samme elementnavne som Sundhed-appens egen eksport
+• SQLite — daglige totaler, klar til at blive spurgt
+
+KUN DET, DER ER ÆNDRET
+Første kørsel læser det hele. Hver kørsel derefter læser kun det, der er kommet til siden, og ved, hvad der er slettet — noget det indbyggede format slet ikke kan udtrykke. Du kan også stoppe ved en dato i stedet for at læse hele biblioteket.
+
+SEND DET AF SIG SELV
+Peg på en WebDAV-mappe — Nextcloud eller hvad som helst andet, der taler protokollen — så går der en kopi af sted omtrent en gang om dagen, og den fjernes fra telefonen, når den er nået frem. Gamle eksporter kan skæres ned til de nyeste få, for en fuld kørsel fylder godt over en gigabyte.
+
+ALLE TYPER, IKKE ET UDVALG
+Skridt, puls, søvnfaser, træning med GPS-spor, elektrokardiogrammer inklusive hele spændingskurven, blodtryk holdt parvis, aktivitetsringene, ernæring, symptomer, audiogrammer. Omkring 190 slags målinger, hentet fra systemet selv i stedet for en håndskrevet liste. Appen kan også tjekke, hvilke af dem der rent faktisk indeholder noget, hvilket for de fleste er en lille del.
+
+DINE DATA BLIVER DINE
+Ingen konto. Ingen analyse. Ingen server i midten. Eksporten lander i Filer og går derhen, du sender den: AirDrop, iCloud Drive eller direkte til din egen mappe. Adgangskoden bor i nøgleringen.
+
+Kræver iOS 27.

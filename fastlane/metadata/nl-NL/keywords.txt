@@ -1,0 +1,1 @@
+gezondheidsdata,healthkit,stap,ecg,training,workout,kopie,webdav,nextcloud,sqlite,xml,archief,gps

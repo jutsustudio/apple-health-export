@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "O Health Export lê seus dados de Saúde para gravá-los em arquivos que ficam com você. Nada é enviado a lugar nenhum: a exportação fica neste dispositivo até você movê-la.";
+"NSHealthUpdateUsageDescription" = "O Health Export nunca grava em Saúde. Ele apenas lê, para salvar seus dados como arquivos.";

@@ -1,0 +1,1 @@
+Sağlık'ın kendi dışa aktarımı büyük arşivlerde yarıda kalır. Bu uygulama verini sayfa sayfa okur, her ölçümü korur: uyku, antrenman, nabız, EKG. Hesap yok, sunucu yok.

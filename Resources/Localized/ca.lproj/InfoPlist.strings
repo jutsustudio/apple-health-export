@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export llegeix les teves dades de Salut per poder-les escriure en fitxers que et queden. No s'envia res enlloc; l'exportació es queda en aquest dispositiu fins que la moguis.";
+"NSHealthUpdateUsageDescription" = "Health Export no escriu mai a Salut. Només llegeix, per poder desar les teves dades com a fitxers.";

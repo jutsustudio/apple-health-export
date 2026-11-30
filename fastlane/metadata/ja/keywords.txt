@@ -1,0 +1,1 @@
+healthkit,エクスポート,心電図,ワークアウト,血圧,体重,記録,保存,機種変更,表計算,運動,gps,webdav,nextcloud,nas,sqlite,xml,同期,履歴

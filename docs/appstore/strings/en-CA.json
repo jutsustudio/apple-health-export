@@ -1,0 +1,32 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Every sample, every year",
+      "title": "Your Health\nhistory, *whole*",
+      "stats": [
+        {"value": "2.79M", "label": "samples, one phone"},
+        {"value": "1.3 GB", "label": "written, no crash"}
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Four formats,\n*one* pass",
+      "pills": ["Opens in a spreadsheet", "Ready to query"]
+    },
+    {
+      "eyebrow": "Every type, not a shortlist",
+      "title": "*190* kinds\nof measurement",
+      "pills": ["Sleep stages", "ECG traces", "Heart rate"]
+    },
+    {
+      "eyebrow": "Workouts, routes, rings",
+      "title": "Nothing left\n*behind*",
+      "pills": ["GPS tracks", "Activity rings"]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Backs up\n*on its own*",
+      "pills": ["Once a day", "Password in Keychain"]
+    }
+  ]
+}

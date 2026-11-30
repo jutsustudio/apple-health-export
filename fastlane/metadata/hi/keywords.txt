@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,स्वास्थ्य,इतिहास,हृदय,धड़कन,ईसीजी,ecg,कसरत,फिटनेस,gps,रिकॉर्ड

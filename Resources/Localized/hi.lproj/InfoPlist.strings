@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export आपका स्वास्थ्य डेटा पढ़ता है ताकि उसे ऐसी फ़ाइलों में लिख सके जो आपके पास रहें। कहीं कुछ नहीं भेजा जाता; एक्सपोर्ट तब तक इसी डिवाइस पर रहता है जब तक आप उसे न हटाएँ।";
+"NSHealthUpdateUsageDescription" = "Health Export स्वास्थ्य में कुछ भी नहीं लिखता। यह सिर्फ़ पढ़ता है, ताकि आपका डेटा फ़ाइलों में सहेजा जा सके।";

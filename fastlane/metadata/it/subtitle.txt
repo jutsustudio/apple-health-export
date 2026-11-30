@@ -1,0 +1,1 @@
+Sonno, passi, HRV in CSV/JSON

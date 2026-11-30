@@ -1,0 +1,25 @@
+A Saúde guarda anos da sua vida. O problema é tirá-los de lá.
+
+A exportação nativa monta um único arquivo XML enorme de uma vez só e, numa biblioteca grande, o processo é interrompido antes de terminar. O que volta para em meio a uma frase, sem o que foi gravado por último: normalmente sono, treinos, variabilidade dos batimentos e os anéis de atividade.
+
+Este aplicativo lê os mesmos dados em páginas pequenas e grava cada uma no disco na hora. A memória não cresce, então o tamanho da sua biblioteca deixa de importar. Um telefone, cinco anos e meio, 2,8 milhões de amostras, 1,3 GB gravados sem problema.
+
+ESCOLHA UM FORMATO
+• NDJSON — um arquivo por tipo, uma amostra por linha
+• CSV — abre no Numbers, no Excel ou em qualquer outra coisa
+• XML — os mesmos nomes de elemento da exportação integrada da Saúde
+• SQLite — totais diários, prontos para consulta
+
+SÓ O QUE MUDOU
+A primeira execução lê tudo. Cada uma depois dela lê só o que chegou desde então, e sabe o que foi apagado — algo que o formato nativo nem consegue expressar. Você também pode parar numa data em vez de ler a biblioteca inteira.
+
+ENVIE SOZINHO
+Aponte para uma pasta WebDAV — Nextcloud, ou qualquer outra que fale o protocolo — e uma cópia sai cerca de uma vez por dia, e é apagada do telefone assim que chega. As exportações antigas podem ser reduzidas às mais recentes, porque uma execução completa passa bem de um gigabyte.
+
+TODO TIPO, NÃO UMA LISTA CURTA
+Passos, batimentos, fases do sono, treinos com seus trajetos de GPS, eletrocardiogramas com o traçado completo de voltagem, pressão arterial mantida em pares, os anéis de atividade, nutrição, sintomas, audiogramas. Cerca de 190 tipos de medição, tirados do próprio sistema em vez de uma lista escrita à mão. O aplicativo também verifica quais deles têm mesmo alguma coisa, que para a maioria das pessoas é uma fração pequena.
+
+SEUS DADOS CONTINUAM SEUS
+Sem conta. Sem análise de uso. Sem servidor no meio. A exportação cai em Arquivos e vai para onde você mandar: AirDrop, iCloud Drive, ou direto para a sua pasta. A senha fica no chaveiro.
+
+Requer iOS 27.

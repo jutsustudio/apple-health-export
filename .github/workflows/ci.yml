@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      # The type catalog is generated from a specific SDK's headers, and the
+      # gate fails when the committed file and the installed SDK disagree.
+      # Pinning the toolchain is what makes that check mean anything here.
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: '27.0'
+
+      - name: Install tools
+        run: brew install xcodegen swiftlint
+
+      - name: Signing identity
+        # Simulator builds are not signed, so an empty team is enough. The
+        # real file is never committed.
+        run: |
+          {
+            echo "DEVELOPMENT_TEAM = "
+            echo "PRODUCT_BUNDLE_IDENTIFIER = com.example.healthexport"
+            echo "EXPORT_PROFILE = "
+          } > Config.xcconfig
+
+      - name: Generate the project
+        run: xcodegen generate
+
+      - name: Quality gate
+        run: scripts/quality_gate.sh
+
+      # The image carries runtimes older than the deployment target, and a
+      # simulator on one of those is not an eligible destination.
+      - name: Pick a simulator
+        run: echo "SIMULATOR=$(scripts/ci_simulator.py)" >> "$GITHUB_ENV"
+
+      - name: Test
+        run: |
+          xcodebuild test \
+            -project HealthExport.xcodeproj \
+            -scheme HealthExport \
+            -destination "id=$SIMULATOR" \
+            CODE_SIGNING_ALLOWED=NO

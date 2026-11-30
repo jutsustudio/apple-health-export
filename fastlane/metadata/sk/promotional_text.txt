@@ -1,0 +1,1 @@
+Vstavaný export zo Zdravia pri veľkej knižnici zlyhá. Táto aplikácia číta údaje po stranách a uloží všetko: spánok, tréningy, tep, EKG. Bez účtu, bez servera.

@@ -1,0 +1,1 @@
+Hälsas inbyggda export ger upp vid stora bibliotek. Den här läser sida för sida och behåller varje värde: sömn, träningspass, puls, EKG. Inget konto, ingen server.

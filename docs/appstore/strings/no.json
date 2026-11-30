@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Hver måling, hvert år",
+      "title": "Alle dataene,\n*komplett*",
+      "stats": [
+        {
+          "value": "2,79 mill.",
+          "label": "målinger, én telefon"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "skrevet, ingen krasj"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Fire formater,\n*én* runde",
+      "pills": [
+        "Åpnes i regneark",
+        "Klar for spørringer"
+      ]
+    },
+    {
+      "eyebrow": "Alle typer, ikke et utvalg",
+      "title": "*190* slags\nmålinger",
+      "pills": [
+        "Søvnfaser",
+        "EKG-kurver",
+        "Puls"
+      ]
+    },
+    {
+      "eyebrow": "Trening, ruter, ringer",
+      "title": "Ingenting blir\n*igjen*",
+      "pills": [
+        "GPS-spor",
+        "Aktivitetsringer"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Tar backup\n*av seg selv*",
+      "pills": [
+        "Én gang om dagen",
+        "Passord i nøkkelring"
+      ]
+    }
+  ]
+}

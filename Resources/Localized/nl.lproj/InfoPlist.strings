@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export leest je gezondheidsgegevens om ze als bestanden te bewaren. Er wordt niets verstuurd; de export blijft op dit apparaat tot je hem verplaatst.";
+"NSHealthUpdateUsageDescription" = "Health Export schrijft nooit naar Gezondheid. Het leest alleen, zodat het je gegevens als bestanden kan bewaren.";

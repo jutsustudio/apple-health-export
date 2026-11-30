@@ -1,0 +1,1 @@
+Wbudowany eksport Zdrowia poddaje się przy dużych bibliotekach. Ten czyta dane stronami i zachowuje wszystko: sen, treningi, tętno, EKG. Bez konta, bez serwera.

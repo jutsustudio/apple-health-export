@@ -1,0 +1,1 @@
+healthkit,cópia,segurança,sqlite,webdav,nextcloud,ficheiro,histórico,pulsação,ecg,treino,cardíaca

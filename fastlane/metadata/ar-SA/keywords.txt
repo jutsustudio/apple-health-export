@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,بيانات,صحة,أرشيف,سجل,نبض,القلب,تخطيط,ecg,تمارين,لياقة,gps,نسخة

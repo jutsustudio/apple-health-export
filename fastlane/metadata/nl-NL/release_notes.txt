@@ -1,0 +1,1 @@
+Exports zijn nu in de app te zien en te verwijderen, en er kan dagelijks een kopie naar je eigen server gaan. Hartslag wordt voortaan in slagen per minuut geëxporteerd.

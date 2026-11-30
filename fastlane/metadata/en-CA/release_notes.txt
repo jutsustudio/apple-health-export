@@ -1,0 +1,1 @@
+Exports can be listed and deleted from inside the app, and a copy can be sent to your own server once a day. Heart rate now exports in beats per minute.

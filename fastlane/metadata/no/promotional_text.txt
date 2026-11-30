@@ -1,0 +1,1 @@
+Den innebygde eksporten fra Helse gir opp ved store bibliotek. Denne leser side for side og tar vare på hver måling: søvn, trening, puls, EKG. Ingen konto, ingen server.

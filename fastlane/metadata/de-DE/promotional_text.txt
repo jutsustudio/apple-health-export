@@ -1,0 +1,1 @@
+Der eingebaute Health-Export scheitert an großen Datenmengen. Dieser liest seitenweise und behält jeden Wert: Schlaf, Workouts, Puls, EKG. Kein Konto, kein Server.

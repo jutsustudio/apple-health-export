@@ -1,0 +1,1 @@
+healthkit,심전도,운동,워크아웃,혈압,체중,기록,추출,변환,헬스,피트니스,심박변이도,gps,활동링,동기화,보관,webdav,nextcloud,nas,sqlite,xml

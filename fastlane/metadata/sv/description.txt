@@ -1,0 +1,25 @@
+I Hälsa ligger år av ditt liv. Problemet är att få ut dem.
+
+Den inbyggda exporten bygger en enda enorm XML-fil i ett svep, och vid ett stort bibliotek stoppas processen innan den blir klar. Det som kommer tillbaka slutar mitt i, och med slutet försvinner det som skrevs sist: sömn, träningspass, pulsvariabilitet, aktivitetsringarna.
+
+Den här appen läser samma data i små sidor och skriver varje sida till disk direkt. Minnet växer aldrig, så bibliotekets storlek slutar spela roll. En telefon, fem och ett halvt år, 2,8 miljoner mätvärden, 1,3 GB utan att haka upp sig.
+
+VÄLJ FORMAT
+• NDJSON — en fil per typ, ett värde per rad
+• CSV — öppnas i Numbers, Excel eller vad som helst
+• XML — samma elementnamn som Hälsa-appens egen export
+• SQLite — dagssummor, redo att frågas ut
+
+BARA DET SOM ÄNDRATS
+Första körningen läser allt. Varje därefter bara det som tillkommit, och den känner till raderingar — något det inbyggda formatet inte kan uttrycka. Du kan också stanna vid ett datum.
+
+SKICKA AV SIG SJÄLV
+Peka ut en WebDAV-mapp — Nextcloud eller något annat — så går en kopia iväg ungefär en gång om dagen och tas bort från telefonen när den kommit fram. Äldre exporter kan begränsas till de senaste få: en full körning är långt över en gigabyte.
+
+ALLA TYPER, INTE ETT URVAL
+Steg, puls, sömnfaser, träningspass med GPS-spår, elektrokardiogram med hela spänningskurvan, blodtryck parvis, aktivitetsringarna, näring, symtom, audiogram. Omkring 190 sorters mätvärden, hämtade ur systemet självt. Appen kan också kolla vilka av dem som faktiskt innehåller något — för de flesta en liten del.
+
+DINA DATA FÖRBLIR DINA
+Inget konto. Ingen analys. Ingen server emellan. Exporten hamnar i Filer och går dit du skickar den. Lösenordet ligger i nyckelringen.
+
+Kräver iOS 27.

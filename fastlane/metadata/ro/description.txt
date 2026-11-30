@@ -1,0 +1,25 @@
+În Sănătate stau ani din viața ta. Problema e să îi scoți de acolo.
+
+Exportul integrat construiește un singur fișier XML uriaș dintr-o singură trecere, iar pe o bibliotecă mare procesul e oprit înainte să termine. Ce primești înapoi se încheie la mijlocul unei fraze, fără ce s-a scris ultima dată: de obicei somnul, antrenamentele, variabilitatea pulsului și inelele de activitate.
+
+Această aplicație citește aceleași date în pagini mici și scrie fiecare pagină pe disc imediat. Memoria nu crește, așa că mărimea bibliotecii încetează să conteze. Un telefon, cinci ani și jumătate, 2,8 milioane de înregistrări, 1,3 GB scriși fără poticneli.
+
+ALEGE UN FORMAT
+• NDJSON — un fișier pentru fiecare tip, o înregistrare pe rând
+• CSV — se deschide în Numbers, Excel sau orice altceva
+• XML — aceleași nume de elemente ca în exportul integrat din Sănătate
+• SQLite — totaluri zilnice, gata de interogat
+
+DOAR CE S-A SCHIMBAT
+Prima rulare citește tot. Fiecare rulare de după citește doar ce a apărut între timp și știe ce a fost șters — ceva ce formatul integrat nici nu poate exprima. Te poți opri și la o dată, în loc să citești toată biblioteca.
+
+TRIMITE-L SINGUR
+Indică un dosar WebDAV — Nextcloud sau orice altceva care îl vorbește — și o copie pleacă aproximativ o dată pe zi, apoi e ștearsă de pe telefon după ce a ajuns. Exporturile vechi pot fi reduse la cele mai recente, fiindcă o rulare completă trece binișor de un gigabait.
+
+TOATE TIPURILE, NU O LISTĂ SCURTĂ
+Pași, puls, fazele somnului, antrenamente cu urmele lor GPS, electrocardiograme inclusiv traseul complet de tensiune, tensiune arterială păstrată în perechi, inelele de activitate, nutriție, simptome, audiograme. În jur de 190 de feluri de măsurători, luate din sistemul însuși în loc de o listă scrisă de mână. Aplicația poate și să verifice care dintre ele chiar conțin ceva, ceea ce pentru majoritatea oamenilor e o parte mică.
+
+DATELE TALE RĂMÂN ALE TALE
+Fără cont. Fără analitice. Fără server la mijloc. Exportul ajunge în Fișiere și merge unde îl trimiți: AirDrop, iCloud Drive sau direct în dosarul tău. Parola stă în brelocul de chei.
+
+Necesită iOS 27.

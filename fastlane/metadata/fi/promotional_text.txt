@@ -1,0 +1,1 @@
+Terveys-apin oma vienti kaatuu isoilla kirjastoilla. Tämä lukee tiedot sivu kerrallaan ja säilyttää jokaisen mittauksen: uni, treenit, syke, EKG. Ei tiliä, ei palvelinta.

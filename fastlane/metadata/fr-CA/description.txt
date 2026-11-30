@@ -1,0 +1,25 @@
+Santé contient des années de votre vie. Le problème est de les en sortir.
+
+L’export intégré fabrique un unique fichier XML énorme en une seule passe, et sur une grosse bibliothèque le processus est arrêté avant la fin. Ce qui revient s’interrompt au milieu, et avec la fin disparaît ce qui a été écrit en dernier : sommeil, entraînements, variabilité du pouls, anneaux d’activité.
+
+Cette app lit les mêmes données par petites pages et écrit chacune sur le disque aussitôt. La mémoire n’augmente jamais, donc la taille de la bibliothèque cesse d’avoir de l’importance. Un téléphone, cinq ans et demi, 2,8 millions de mesures, 1,3 Go sans accroc.
+
+CHOISISSEZ UN FORMAT
+• NDJSON — un fichier par type, un échantillon par ligne
+• CSV — s’ouvre dans Numbers, Excel ou n’importe quoi d’autre
+• XML — les mêmes noms d’éléments que l’export intégré de Santé
+• SQLite — totaux journaliers, prêts à interroger
+
+SEULEMENT CE QUI A CHANGÉ
+La première exécution lit tout. Chacune ensuite ne lit que ce qui est arrivé depuis, et connaît les suppressions — ce que le format intégré ne sait pas exprimer. Vous pouvez aussi vous arrêter à une date.
+
+L’ENVOYER TOUT SEUL
+Indiquez un dossier WebDAV — Nextcloud ou autre — et une copie part environ une fois par jour, puis disparaît du téléphone une fois arrivée. Les exports anciens peuvent se limiter aux derniers : une exécution complète dépasse le gigaoctet.
+
+TOUS LES TYPES, PAS UNE SÉLECTION
+Pas, pouls, phases de sommeil, entraînements avec tracés GPS, électrocardiogrammes avec la courbe complète, tension artérielle par paires, anneaux d’activité, nutrition, symptômes, audiogrammes. Environ 190 sortes de mesures, prises dans le système lui-même. L’app peut aussi vérifier lesquelles contiennent quelque chose : chez la plupart, une petite partie.
+
+VOS DONNÉES RESTENT LES VÔTRES
+Aucun compte. Aucune analyse. Aucun serveur au milieu. L’export arrive dans Fichiers et part où vous l’envoyez. Le mot de passe reste dans le trousseau.
+
+Nécessite iOS 27.

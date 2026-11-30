@@ -1,0 +1,1 @@
+sundhed,helbred,healthkit,puls,ekg,træning,sikkerhedskopi,webdav,nextcloud,sqlite,xml,gps,regneark

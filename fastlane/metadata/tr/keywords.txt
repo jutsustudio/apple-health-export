@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,dışa,arşiv,geçmiş,nabız,kalp,ekg,antrenman,egzersiz,gps,kayıt

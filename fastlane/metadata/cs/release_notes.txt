@@ -1,0 +1,1 @@
+Exporty je vidět a jde je mazat přímo v aplikaci a kopie může jednou denně odejít na váš server. Tep se nově exportuje v tepech za minutu.

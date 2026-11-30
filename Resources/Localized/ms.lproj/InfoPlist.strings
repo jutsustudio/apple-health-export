@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export membaca data Kesihatan anda supaya boleh ditulis sebagai fail yang anda simpan. Tiada apa-apa dihantar ke mana-mana; eksport kekal pada peranti ini sehingga anda memindahkannya.";
+"NSHealthUpdateUsageDescription" = "Health Export tidak pernah menulis ke Kesihatan. Ia hanya membaca, supaya data anda boleh disimpan sebagai fail.";

@@ -1,0 +1,1 @@
+gesundheit,healthkit,schritt,ekg,training,workout,sicherung,webdav,nextcloud,sqlite,xml,archiv,gps

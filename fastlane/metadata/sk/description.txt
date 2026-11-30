@@ -1,0 +1,25 @@
+V Zdraví ležia roky vášho života. Problém je dostať ich von.
+
+Vstavaný export skladá jeden obrovský súbor XML na jeden raz a pri veľkej knižnici sa proces zastaví skôr, než stihne skončiť. To, čo sa vráti, končí uprostred vety a chýba v tom to, čo sa zapisovalo naposledy: zvyčajne spánok, tréningy, variabilita tepu a krúžky aktivity.
+
+Táto aplikácia číta tie isté údaje po malých stránkach a každú hneď zapisuje na disk. Pamäť nerastie, takže na veľkosti knižnice prestane záležať. Jeden telefón, päť a pol roka, 2,8 milióna záznamov, 1,3 GB zapísaných bez zaváhania.
+
+VYBERTE SI FORMÁT
+• NDJSON — jeden súbor na typ, jeden záznam na riadok
+• CSV — otvorí sa v Numbers, Exceli aj kdekoľvek inde
+• XML — tie isté názvy prvkov, aké používa export od Applu
+• SQLite — denné súčty, pripravené na dopytovanie
+
+LEN TO, ČO SA ZMENILO
+Prvý beh prečíta všetko. Každý ďalší len to, čo medzitým pribudlo, a vie aj o tom, čo bolo zmazané — čo vstavaný formát nevie vyjadriť vôbec. Môžete sa tiež zastaviť pri dátume namiesto čítania celej knižnice.
+
+NECH SA ODOŠLE SÁM
+Nasmerujte ho na priečinok WebDAV — Nextcloud alebo čokoľvek iné, čo ho ovláda — a kópia odchádza zhruba raz denne a po doručení zmizne z telefónu. Staré exporty sa dajú prerezať na niekoľko najnovších, pretože celý beh má výrazne cez gigabajt.
+
+VŠETKY TYPY, NIE VÝBER
+Kroky, tep, fázy spánku, tréningy aj s trasami z GPS, elektrokardiogramy vrátane celého priebehu napätia, krvný tlak držaný v dvojiciach, krúžky aktivity, výživa, príznaky, audiogramy. Asi 190 druhov meraní, prevzatých priamo zo systému namiesto ručne písaného zoznamu. Aplikácia tiež vie zistiť, v ktorých z nich vôbec niečo je — u väčšiny ľudí je to malý zlomok.
+
+VAŠE ÚDAJE ZOSTANÚ VAŠE
+Žiadny účet. Žiadna analytika. Žiadny server medzi tým. Export pristane v Súboroch a pôjde tam, kam ho pošlete: AirDrop, iCloud Drive, alebo rovno do vášho priečinka. Heslo býva v zväzku kľúčov.
+
+Vyžaduje iOS 27.

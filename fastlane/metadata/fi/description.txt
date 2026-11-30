@@ -1,0 +1,25 @@
+Terveys-appiin on kertynyt vuosia elämääsi. Ongelma on saada ne sieltä ulos.
+
+Sisäänrakennettu vienti kokoaa yhden valtavan XML-tiedoston yhdellä kertaa, ja isolla kirjastolla käsittely keskeytetään ennen kuin se ehtii valmiiksi. Tulos katkeaa kesken lauseen, ja mukana ei ole viimeksi kirjoitettua: yleensä uni, treenit, sykevälivaihtelu ja aktiivisuusrenkaat.
+
+Tämä sovellus lukee samat tiedot pieninä sivuina ja kirjoittaa jokaisen levylle heti. Muistinkulutus ei kasva, joten kirjaston koolla ei ole enää väliä. Yksi puhelin, viisi ja puoli vuotta, 2,8 miljoonaa mittausta, 1,3 Gt kirjoitettuna ilman kompastelua.
+
+VALITSE MUOTO
+• NDJSON — yksi tiedosto tyyppiä kohti, yksi mittaus rivillä
+• CSV — aukeaa Numbersissa, Excelissä tai missä tahansa muualla
+• XML — samat elementtien nimet kuin Terveys-apin omassa viennissä
+• SQLite — päiväkohtaiset summat, valmiina kyselyihin
+
+VAIN SE, MIKÄ MUUTTUI
+Ensimmäinen ajo lukee kaiken. Jokainen sen jälkeen lukee vain sen, mitä on tullut lisää, ja tietää mitä on poistettu — jotain, mitä sisäänrakennettu muoto ei osaa edes ilmaista. Voit myös pysähtyä päivämäärään sen sijaan, että lukisit koko kirjaston.
+
+LÄHETÄ SE ITSEKSEEN
+Osoita WebDAV-kansioon — Nextcloudiin tai mihin tahansa muuhun, joka puhuu sitä — niin kopio lähtee suunnilleen kerran vuorokaudessa ja poistuu puhelimesta perille päästyään. Vanhat viennit voi karsia muutamaan uusimpaan, koska täysi ajo on reilusti yli gigatavun.
+
+KAIKKI TYYPIT, EI VALIKOITUA LISTAA
+Askeleet, syke, unen vaiheet, treenit GPS-jälkineen, sydänsähkökäyrät koko jännitekäyrää myöten, verenpaine pareina säilytettynä, aktiivisuusrenkaat, ravinto, oireet, audiogrammit. Noin 190 mittaustyyppiä, otettuna järjestelmästä itsestään käsin kirjoitetun listan sijaan. Sovellus osaa myös tarkistaa, missä niistä on oikeasti jotain, mikä useimmilla on pieni osa.
+
+TIETOSI PYSYVÄT SINUN
+Ei tiliä. Ei analytiikkaa. Ei palvelinta välissä. Vienti päätyy Tiedostoihin ja menee sinne minne sen lähetät: AirDrop, iCloud Drive tai suoraan omaan kansioosi. Salasana asuu avainnipussa.
+
+Vaatii iOS 27:n.

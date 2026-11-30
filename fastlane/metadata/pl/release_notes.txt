@@ -1,0 +1,1 @@
+Eksporty widać i można je usuwać w aplikacji, a kopia może codziennie trafiać na Twój serwer. Tętno eksportuje się teraz w uderzeniach na minutę.

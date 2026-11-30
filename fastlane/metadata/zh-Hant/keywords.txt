@@ -1,0 +1,1 @@
+healthkit,運動,血壓,體重,試算表,紀錄,歷史,同步,轉移,換機,路線,gps,健身,活動圓圈,webdav,nextcloud,nas,sqlite,xml,資料庫,ecg

@@ -1,0 +1,25 @@
+U Zdravlju leže godine tvog života. Problem ih je izvući van.
+
+Ugrađeni izvoz slaže jednu golemu XML datoteku u jednom prolazu, a na velikoj biblioteci proces se zaustavi prije nego što završi. Ono što dobiješ natrag prekida se usred rečenice, bez onoga što je zapisano posljednje: obično san, treninzi, varijabilnost pulsa i prstenovi aktivnosti.
+
+Ova aplikacija čita iste podatke u malim stranicama i svaku odmah zapisuje na disk. Memorija ne raste, pa veličina biblioteke prestaje biti važna. Jedan telefon, pet i pol godina, 2,8 milijuna zapisa, 1,3 GB zapisanih bez zastoja.
+
+ODABERI FORMAT
+• NDJSON — jedna datoteka po vrsti, jedan zapis po retku
+• CSV — otvara se u Numbersu, Excelu ili bilo čemu drugom
+• XML — ista imena elemenata kao u ugrađenom izvozu Zdravlja
+• SQLite — dnevni zbrojevi, spremni za upite
+
+SAMO ONO ŠTO SE PROMIJENILO
+Prvo pokretanje pročita sve. Svako sljedeće čita samo ono što je u međuvremenu stiglo i zna što je obrisano — nešto što ugrađeni format uopće ne zna izraziti. Možeš i stati na datumu umjesto da čitaš cijelu biblioteku.
+
+NEKA SE POŠALJE SAM
+Uputi ga na WebDAV mapu — Nextcloud ili bilo što drugo što ga govori — i kopija odlazi otprilike jednom dnevno, a s telefona se briše čim stigne. Stari izvozi mogu se prorijediti na nekoliko najnovijih, jer je potpuno pokretanje dobrano preko gigabajta.
+
+SVAKA VRSTA, NE PROBRANI POPIS
+Koraci, puls, faze sna, treninzi sa svojim GPS tragovima, elektrokardiogrami uključujući cijeli tijek napona, krvni tlak čuvan u parovima, prstenovi aktivnosti, prehrana, simptomi, audiogrami. Oko 190 vrsta mjerenja, uzetih iz samog sustava umjesto iz ručno pisanog popisa. Aplikacija može i provjeriti u kojima od njih uopće ima nečega, što je kod većine ljudi mali dio.
+
+TVOJI PODACI OSTAJU TVOJI
+Bez računa. Bez analitike. Bez poslužitelja u sredini. Izvoz završi u Datotekama i ide kamo ga pošalješ: AirDrop, iCloud Drive ili ravno u tvoju mapu. Lozinka živi u svežnju ključeva.
+
+Zahtijeva iOS 27.

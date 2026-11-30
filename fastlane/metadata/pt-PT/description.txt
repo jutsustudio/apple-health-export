@@ -1,0 +1,25 @@
+A Saúde guarda anos da sua vida. O problema é tirá-los de lá.
+
+A exportação incorporada constrói um único ficheiro XML enorme de uma só vez e, numa biblioteca grande, o processo é interrompido antes de acabar. O que volta para a meio de uma frase, sem aquilo que foi escrito por último: normalmente sono, treinos, variabilidade da pulsação e os anéis de atividade.
+
+Esta aplicação lê os mesmos dados em páginas pequenas e escreve cada uma no disco de imediato. A memória não cresce, por isso o tamanho da sua biblioteca deixa de importar. Um telemóvel, cinco anos e meio, 2,8 milhões de amostras, 1,3 GB escritos sem dificuldade.
+
+ESCOLHA UM FORMATO
+• NDJSON — um ficheiro por tipo, uma amostra por linha
+• CSV — abre no Numbers, no Excel ou em qualquer outra coisa
+• XML — os mesmos nomes de elemento da exportação integrada da Saúde
+• SQLite — totais diários, prontos a consultar
+
+SÓ O QUE MUDOU
+A primeira execução lê tudo. Cada uma a seguir lê apenas o que chegou desde então, e sabe o que foi apagado — algo que o formato incorporado nem consegue exprimir. Também pode parar numa data em vez de ler a biblioteca inteira.
+
+ENVIE SOZINHO
+Indique uma pasta WebDAV — Nextcloud, ou outra qualquer que o fale — e sai uma cópia mais ou menos uma vez por dia, que é apagada do telemóvel assim que chega. As exportações antigas podem ficar reduzidas às mais recentes, porque uma execução completa passa bem de um gigabyte.
+
+TODOS OS TIPOS, NÃO UMA LISTA CURTA
+Passos, pulsação, fases do sono, treinos com os respetivos trajetos de GPS, eletrocardiogramas incluindo o traçado completo de voltagem, tensão arterial guardada aos pares, os anéis de atividade, nutrição, sintomas, audiogramas. Cerca de 190 tipos de medição, retirados do próprio sistema em vez de uma lista escrita à mão. A aplicação também consegue verificar quais deles têm mesmo alguma coisa, que para a maioria das pessoas é uma fração pequena.
+
+OS SEUS DADOS CONTINUAM SEUS
+Sem conta. Sem análise de utilização. Sem servidor pelo meio. A exportação fica em Ficheiros e vai para onde a mandar: AirDrop, iCloud Drive, ou diretamente para a sua pasta. A palavra-passe fica no porta-chaves.
+
+Requer iOS 27.

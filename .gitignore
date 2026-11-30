@@ -1,0 +1,20 @@
+# The project is generated from project.yml
+*.xcodeproj/
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.ipa
+xcuserdata/
+*.xcuserstate
+*.xcresult
+
+# Local signing identity
+Config.xcconfig
+
+.DS_Store
+
+# Rendered by scripts/screenshots.py
+fastlane/screenshots/
+docs/appstore/strings.js
+docs/appstore/raw/

@@ -1,0 +1,1 @@
+Les exportacions es veuen i s'esborren des de dins de l'aplicació, i cada dia en pot sortir una còpia cap al teu servidor. El pols ara s'exporta en batecs per minut.

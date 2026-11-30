@@ -1,0 +1,25 @@
+In Gezondheid liggen jaren van je leven. Ze eruit krijgen is het probleem.
+
+De ingebouwde export bouwt in één keer één enorm XML-bestand, en bij een grote bibliotheek wordt dat proces gestopt voordat het klaar is. Wat je terugkrijgt houdt midden in een zin op, zonder wat als laatste werd geschreven: meestal slaap, workouts, hartslagvariabiliteit en de activiteitsringen.
+
+Deze app leest dezelfde gegevens in kleine pagina's en schrijft elke pagina meteen naar schijf. Het geheugen groeit niet, dus de omvang van je bibliotheek doet er niet meer toe. Eén telefoon, vijfenhalf jaar, 2,8 miljoen metingen, 1,3 GB zonder haperen weggeschreven.
+
+KIES EEN FORMAAT
+• NDJSON — één bestand per type, één meting per regel
+• CSV — opent in Numbers, Excel of wat je maar wilt
+• XML — dezelfde elementnamen als de ingebouwde export van Gezondheid
+• SQLite — dagtotalen, klaar om te bevragen
+
+ALLEEN WAT VERANDERD IS
+De eerste keer wordt alles gelezen. Daarna alleen wat er sindsdien bij kwam, inclusief wat er is verwijderd — iets wat het ingebouwde formaat helemaal niet kan uitdrukken. Je kunt ook bij een datum stoppen in plaats van de hele bibliotheek te lezen.
+
+STUUR HET ZELFSTANDIG WEG
+Wijs een WebDAV-map aan — Nextcloud, of iets anders dat het spreekt — en er gaat ongeveer eens per dag een kopie heen, die van de telefoon verdwijnt zodra hij is aangekomen. Oude exports kun je terugbrengen tot de nieuwste paar, want een volledige export is ruim een gigabyte.
+
+ELK TYPE, GEEN SELECTIE
+Stappen, hartslag, slaapfasen, workouts met hun GPS-sporen, elektrocardiogrammen inclusief het volledige spanningssignaal, bloeddruk als paren bewaard, de activiteitsringen, voeding, symptomen, audiogrammen. Ongeveer 190 soorten metingen, uit het systeem zelf gehaald in plaats van uit een met de hand geschreven lijst. De app kan ook nagaan welke er werkelijk iets in hebben staan, wat voor de meeste mensen een klein deel is.
+
+JOUW GEGEVENS BLIJVEN VAN JOU
+Geen account. Geen analytics. Geen server ertussen. De export komt in Bestanden terecht en gaat waar jij hem heen stuurt: AirDrop, iCloud Drive, of rechtstreeks naar je eigen map. Het wachtwoord staat in de sleutelhanger.
+
+Vereist iOS 27.

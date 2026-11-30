@@ -1,0 +1,25 @@
+In Health liegen Jahre deines Lebens. Das Problem ist, sie wieder herauszubekommen.
+
+Der eingebaute Export baut eine einzige riesige XML-Datei in einem Durchgang, und bei einer großen Bibliothek wird der Vorgang vorher beendet. Was zurückkommt, bricht mittendrin ab, und mit dem Ende verschwindet das zuletzt Geschriebene: Schlaf, Workouts, Herzfrequenzvariabilität, die Aktivitätsringe.
+
+Diese App liest dieselben Daten in kleinen Seiten und schreibt jede sofort auf die Platte. Der Speicher wächst nicht, damit spielt die Größe der Bibliothek keine Rolle mehr. Ein Telefon, fünfeinhalb Jahre, 2,8 Millionen Werte, 1,3 GB ohne Stocken.
+
+FORMAT WÄHLEN
+• NDJSON — eine Datei je Typ, ein Sample je Zeile
+• CSV — öffnet sich in Numbers, Excel und allem anderen
+• XML — dieselben Elementnamen wie der eingebaute Export der Health-App
+• SQLite — Tageswerte, bereit für Abfragen
+
+NUR WAS SICH GEÄNDERT HAT
+Der erste Lauf liest alles. Jeder weitere nur das seither Dazugekommene, und er kennt Löschungen — die das eingebaute Format gar nicht ausdrücken kann. Man kann auch bei einem Datum aufhören.
+
+VON SELBST VERSCHICKEN
+Gib einen WebDAV-Ordner an — Nextcloud oder etwas anderes — und eine Kopie geht etwa einmal am Tag hinaus und verschwindet vom Telefon, sobald sie angekommen ist. Ältere Exporte lassen sich auf die neuesten paar begrenzen: ein voller Lauf ist deutlich über ein Gigabyte.
+
+ALLE TYPEN, KEINE AUSWAHL
+Schritte, Herzfrequenz, Schlafphasen, Workouts mit GPS-Strecken, Elektrokardiogramme samt vollständigem Spannungsverlauf, Blutdruck als Paar, Aktivitätsringe, Ernährung, Symptome, Audiogramme. Rund 190 Arten von Messwerten, aus dem System selbst genommen. Die App kann auch prüfen, in welchen davon überhaupt etwas steht — bei den meisten ist das ein kleiner Teil.
+
+DEINE DATEN BLEIBEN DEINE
+Kein Konto. Keine Analyse. Kein Server dazwischen. Der Export landet in „Dateien“ und geht dorthin, wohin du ihn schickst. Das Passwort liegt im Schlüsselbund.
+
+Erfordert iOS 27.

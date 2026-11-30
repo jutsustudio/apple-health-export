@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Ogni campione, ogni anno",
+      "title": "La tua Salute,\n*intera*",
+      "stats": [
+        {
+          "value": "2,79 Mln",
+          "label": "campioni, un telefono"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "scritti, zero crash"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "4 formati,\n*un* passaggio",
+      "pills": [
+        "Si apre in un foglio",
+        "Pronto per le query"
+      ]
+    },
+    {
+      "eyebrow": "Ogni tipo, non una selezione",
+      "title": "*190* tipi\ndi misurazione",
+      "pills": [
+        "Fasi del sonno",
+        "Tracce ECG",
+        "Battito cardiaco"
+      ]
+    },
+    {
+      "eyebrow": "Allenamenti, percorsi, anelli",
+      "title": "Niente resta\n*indietro*",
+      "pills": [
+        "Tracce GPS",
+        "Anelli attività"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Backup\n*da solo*",
+      "pills": [
+        "Una volta al giorno",
+        "Password al sicuro"
+      ]
+    }
+  ]
+}

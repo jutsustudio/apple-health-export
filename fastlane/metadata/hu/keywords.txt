@@ -1,0 +1,1 @@
+healthkit,biztonsági,másolat,ekg,hrv,edzés,sqlite,xml,webdav,nextcloud,archívum,szív,gps,lépésszám

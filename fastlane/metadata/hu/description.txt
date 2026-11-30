@@ -1,0 +1,25 @@
+Az Egészségben évek gyűlnek össze az életedből. A gond az, hogy kijuttasd őket onnan.
+
+A beépített export egyetlen menetben épít fel egyetlen hatalmas XML-fájlt, és nagy adattár esetén a folyamatot leállítják, mielőtt végezne. Amit visszakapsz, mondat közepén ér véget, és hiányzik belőle, ami utoljára íródott: rendszerint az alvás, az edzések, a pulzusvariabilitás és a tevékenységgyűrűk.
+
+Ez az alkalmazás ugyanazokat az adatokat kis oldalakban olvassa, és mindegyiket azonnal lemezre írja. A memória nem nő, így az adattár mérete megszűnik számítani. Egy telefon, öt és fél év, 2,8 millió mérés, 1,3 GB fennakadás nélkül kiírva.
+
+VÁLASSZ FORMÁTUMOT
+• NDJSON — típusonként egy fájl, soronként egy mérés
+• CSV — megnyílik a Numbersben, az Excelben és bárhol máshol
+• XML — ugyanazok az elemnevek, mint az Egészség app beépített exportjában
+• SQLite — napi összesítések, lekérdezésre készen
+
+CSAK AMI VÁLTOZOTT
+Az első futás mindent beolvas. Utána mindegyik csak azt, ami azóta érkezett, és tud arról is, amit töröltek — ezt a beépített formátum egyáltalán nem tudja kifejezni. Megállhatsz egy dátumnál is ahelyett, hogy az egész adattárat olvasnád.
+
+KÜLDJE EL MAGÁT
+Adj meg egy WebDAV-mappát — Nextcloudot vagy bármi mást, ami beszéli — és nagyjából naponta egyszer útnak indul egy másolat, amit a telefon megérkezés után töröl. A régi exportok visszanyeshetők a legutóbbi néhányra, mert egy teljes futás jóval egy gigabájt fölött van.
+
+MINDEN TÍPUS, NEM VÁLOGATÁS
+Lépések, pulzus, alvási fázisok, edzések a GPS-nyomvonalukkal, elektrokardiogramok a teljes feszültséggörbével, vérnyomás párban tartva, a tevékenységgyűrűk, táplálkozás, tünetek, audiogramok. Körülbelül 190 mérésfajta, magából a rendszerből véve, nem kézzel írt listából. Az alkalmazás azt is meg tudja nézni, melyikben van egyáltalán valami — a legtöbb embernél ez kis hányad.
+
+AZ ADATAID A TIÉID MARADNAK
+Nincs fiók. Nincs analitika. Nincs szerver közötte. Az export a Fájlokba kerül, és oda megy, ahová küldöd: AirDrop, iCloud Drive, vagy egyenesen a saját mappádba. A jelszó a kulcskarikán lakik.
+
+iOS 27 szükséges hozzá.

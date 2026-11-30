@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Exportはヘルスケアのデータを読み取り、手元に残るファイルとして書き出します。データはどこにも送信されず、書き出したものは移動するまでこのデバイスに残ります。";
+"NSHealthUpdateUsageDescription" = "Health Exportはヘルスケアに書き込みません。データをファイルとして保存するために、読み取りのみを行います。";

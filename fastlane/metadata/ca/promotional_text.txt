@@ -1,0 +1,1 @@
+L'exportació integrada de Salut es rendeix amb biblioteques grans. Aquesta llegeix les dades per pàgines i desa cada mostra: son, entrenaments, pols, ECG. Sense compte.

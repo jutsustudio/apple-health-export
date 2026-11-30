@@ -1,0 +1,25 @@
+Kesihatan menyimpan bertahun-tahun hidup anda. Masalahnya ialah mengeluarkannya.
+
+Eksport terbina dalam membina satu fail XML yang amat besar dalam satu jalan, dan pada pustaka yang besar prosesnya dihentikan sebelum sempat habis. Apa yang kembali terputus di tengah ayat, tanpa apa yang ditulis paling akhir: biasanya tidur, senaman, kebolehubahan denyut jantung dan cincin aktiviti.
+
+Aplikasi ini membaca data yang sama dalam muka surat kecil dan terus menulis setiap satu ke cakera. Ingatan tidak membesar, jadi saiz pustaka anda berhenti menjadi hal. Satu telefon, lima setengah tahun, 2.8 juta rekod, 1.3 GB ditulis tanpa tersekat.
+
+PILIH SATU FORMAT
+• NDJSON — satu fail bagi setiap jenis, satu rekod satu baris
+• CSV — terbuka dalam Numbers, Excel atau apa sahaja
+• XML — nama elemen yang sama dengan eksport terbina dalam apl Kesihatan
+• SQLite — jumlah harian, sedia untuk disoal
+
+HANYA YANG BERUBAH
+Jalan pertama membaca semuanya. Setiap jalan selepasnya hanya membaca yang masuk sejak itu, dan tahu apa yang telah dipadam — sesuatu yang format terbina dalam langsung tidak dapat nyatakan. Anda juga boleh berhenti pada satu tarikh dan bukannya membaca seluruh pustaka.
+
+BIAR IA HANTAR SENDIRI
+Tuding ke folder WebDAV — Nextcloud, atau apa sahaja yang bertutur protokol itu — dan satu salinan bertolak lebih kurang sekali sehari, lalu dipadam dari telefon sebaik sahaja tiba. Eksport lama boleh dicantas kepada beberapa yang terbaharu, kerana satu jalan penuh jauh melebihi satu gigabait.
+
+SETIAP JENIS, BUKAN SENARAI PILIHAN
+Langkah, denyut jantung, fasa tidur, senaman berserta jejak GPS, elektrokardiogram termasuk seluruh lengkung voltan, tekanan darah disimpan berpasangan, cincin aktiviti, pemakanan, gejala, audiogram. Kira-kira 190 jenis ukuran, diambil daripada sistem itu sendiri dan bukan senarai yang ditulis tangan. Aplikasi juga boleh memeriksa yang mana benar-benar berisi, yang bagi kebanyakan orang hanya sebahagian kecil.
+
+DATA ANDA KEKAL MILIK ANDA
+Tiada akaun. Tiada analitik. Tiada pelayan di tengah. Hasil eksport mendarat dalam Files dan pergi ke mana anda hantar: AirDrop, iCloud Drive, atau terus ke folder anda sendiri. Kata laluan tinggal dalam rantai kunci.
+
+Memerlukan iOS 27.

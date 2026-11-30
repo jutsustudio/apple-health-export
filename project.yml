@@ -1,0 +1,82 @@
+name: HealthExport
+# Identity is not in here: copy Config.example.xcconfig to Config.xcconfig and
+# put your team and bundle identifier in that.
+configFiles:
+  Debug: Config.xcconfig
+  Release: Config.xcconfig
+options:
+  minimumXcodeGenVersion: 2.44.0
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    IPHONEOS_DEPLOYMENT_TARGET: "27.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+targets:
+  HealthExport:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - Sources
+      - path: Resources/Assets.xcassets
+        buildPhase: resources
+      # Icon Composer document: layered artwork the system renders as Liquid
+      # Glass in every appearance. Sources for its layers are in IconSource.
+      - path: Resources/AppIcon.icon
+        buildPhase: resources
+      - path: Resources/Localizable.xcstrings
+        buildPhase: resources
+      # One <code>.lproj per language, written by scripts/make_localizations.py.
+      - path: Resources/Localized
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Resources/HealthExport.entitlements
+        TARGETED_DEVICE_FAMILY: 1
+        # Overridden at archive time with scripts/version.sh --build.
+        # A placeholder: an archive overrides it with
+        # scripts/version.sh --build, which counts commits.
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "1.1.0"
+      configs:
+        # Release signs manually against a profile issued through the App Store
+        # Connect API, so an archive needs no Xcode account and can run from a
+        # terminal. Debug stays automatic; the simulator does not sign at all.
+        Release:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: iPhone Distribution
+          PROVISIONING_PROFILE_SPECIFIER: $(EXPORT_PROFILE)
+    scheme:
+      testTargets:
+        - HealthExportTests
+        - HealthExportUITests
+  HealthExportTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "27.0"
+    dependencies:
+      - target: HealthExport
+    sources:
+      - Tests/HealthExportTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(inherited).tests
+        GENERATE_INFOPLIST_FILE: YES
+  HealthExportUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "27.0"
+    dependencies:
+      - target: HealthExport
+    sources:
+      - Tests/HealthExportUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(inherited).uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: HealthExport

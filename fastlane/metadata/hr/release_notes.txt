@@ -1,0 +1,1 @@
+Izvozi se vide i brišu unutar aplikacije, a kopija može svaki dan otići na tvoj poslužitelj. Puls se sada izvozi u otkucajima u minuti.

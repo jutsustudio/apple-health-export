@@ -1,0 +1,1 @@
+Bản xuất có sẵn bỏ dở khi dữ liệu Sức khỏe lớn. Ứng dụng này đọc từng trang và giữ mọi bản ghi: giấc ngủ, buổi tập, nhịp tim, ECG. Không tài khoản, không máy chủ.

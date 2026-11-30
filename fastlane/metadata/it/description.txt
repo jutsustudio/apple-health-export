@@ -1,0 +1,25 @@
+Salute conserva anni della tua vita. Il problema è tirarli fuori.
+
+L'esportazione integrata costruisce un unico enorme file XML in un solo passaggio e, su una libreria grande, il processo viene interrotto prima di finire. Quello che torna indietro si ferma a metà frase, senza ciò che era stato scritto per ultimo: di solito sonno, allenamenti, variabilità del battito e gli anelli attività.
+
+Questa app legge gli stessi dati in piccole pagine e scrive subito ognuna su disco. La memoria non cresce, quindi la dimensione della libreria smette di contare. Un telefono, cinque anni e mezzo, 2,8 milioni di campioni, 1,3 GB scritti senza difficoltà.
+
+SCEGLI UN FORMATO
+• NDJSON — un file per tipo, un campione per riga
+• CSV — si apre in Numbers, Excel o in qualsiasi altra cosa
+• XML — gli stessi nomi di elemento dell'esportazione integrata di Salute
+• SQLite — totali giornalieri, pronti da interrogare
+
+SOLO CIÒ CHE È CAMBIATO
+La prima esecuzione legge tutto. Ogni successiva legge solo ciò che è arrivato da allora, e sa cosa è stato eliminato: una cosa che il formato integrato non riesce nemmeno a esprimere. Puoi anche fermarti a una data invece di leggere l'intera libreria.
+
+MANDALO DA SOLO
+Indica una cartella WebDAV — Nextcloud, o qualsiasi altra che lo supporti — e una copia parte circa una volta al giorno, per poi sparire dal telefono una volta arrivata. Le esportazioni vecchie si possono ridurre alle più recenti, perché una esecuzione completa supera abbondantemente il gigabyte.
+
+OGNI TIPO, NON UN ELENCO SCELTO
+Passi, battito cardiaco, fasi del sonno, allenamenti con le loro tracce GPS, elettrocardiogrammi compresa la traccia completa del voltaggio, pressione sanguigna tenuta in coppie, gli anelli attività, nutrizione, sintomi, audiogrammi. Circa 190 tipi di misurazione, presi dal sistema stesso invece che da un elenco scritto a mano. L'app sa anche controllare quali contengono davvero qualcosa, che per la maggior parte delle persone è una piccola parte.
+
+I TUOI DATI RESTANO TUOI
+Nessun account. Nessuna analitica. Nessun server nel mezzo. L'esportazione finisce in File e va dove la mandi: AirDrop, iCloud Drive, o direttamente nella tua cartella. La password vive nel portachiavi.
+
+Richiede iOS 27.

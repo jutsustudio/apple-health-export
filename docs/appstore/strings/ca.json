@@ -1,0 +1,32 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Cada mostra, cada any",
+      "title": "Tota la teva\nSalut, *sencera*",
+      "stats": [
+        {"value": "2,79 M", "label": "mostres, un telèfon"},
+        {"value": "1,3 GB", "label": "escrits, sense errors"}
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "4 formats,\n*una* passada",
+      "pills": ["Per a fulls de càlcul", "A punt per consultar"]
+    },
+    {
+      "eyebrow": "Tots els tipus, sense retalls",
+      "title": "*190* menes\nde mesura",
+      "pills": ["Fases del son", "Traçats d'ECG", "Freqüència cardíaca"]
+    },
+    {
+      "eyebrow": "Entrenaments, rutes, anells",
+      "title": "No es deixa\n*res* enrere",
+      "pills": ["Rutes GPS", "Anells d'activitat"]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Còpia\n*automàtica*",
+      "pills": ["Un cop al dia", "Contrasenya al clauer"]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+healthkit,còpia,seguretat,sqlite,xml,webdav,nextcloud,arxiu,historial,pols,ecg,entrenament,cor,gps

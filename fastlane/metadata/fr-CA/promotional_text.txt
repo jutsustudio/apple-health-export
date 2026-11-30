@@ -1,0 +1,1 @@
+L’export de Santé abandonne sur les grosses bibliothèques. Celui-ci lit page par page et garde chaque mesure : sommeil, entraînements, pouls, ECG. Sans compte ni serveur.

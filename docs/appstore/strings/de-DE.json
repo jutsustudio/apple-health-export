@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Jeder Wert, jedes Jahr",
+      "title": "Deine Daten,\n*vollständig*",
+      "stats": [
+        {
+          "value": "2,79 Mio.",
+          "label": "Werte, ein Telefon"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "geschrieben, kein Absturz"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Vier Formate,\n*ein* Durchlauf",
+      "pills": [
+        "Öffnet als Tabelle",
+        "Bereit für Abfragen"
+      ]
+    },
+    {
+      "eyebrow": "Jeder Typ, keine Auswahl",
+      "title": "*190* Arten\nvon Messwerten",
+      "pills": [
+        "Schlafphasen",
+        "EKG-Kurven",
+        "Herzfrequenz"
+      ]
+    },
+    {
+      "eyebrow": "Workouts, Routen, Ringe",
+      "title": "Nichts bleibt\n*zurück*",
+      "pills": [
+        "GPS-Strecken",
+        "Aktivitätsringe"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Sichert\n*von selbst*",
+      "pills": [
+        "Einmal am Tag",
+        "Im Schlüsselbund"
+      ]
+    }
+  ]
+}

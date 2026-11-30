@@ -1,0 +1,25 @@
+A Salut hi ha anys de la teva vida. El problema és treure'ls d'allà.
+
+L'exportació integrada construeix un únic fitxer XML enorme en una sola passada i, en una biblioteca gran, el procés s'atura abans d'acabar. El que en surt es talla a mitja frase, sense allò que s'havia escrit al final: normalment el son, els entrenaments, la variabilitat del pols i els anells d'activitat.
+
+Aquesta aplicació llegeix les mateixes dades en pàgines petites i escriu cadascuna al disc immediatament. La memòria no creix, així que la mida de la teva biblioteca deixa d'importar. Un telèfon, cinc anys i mig, 2,8 milions de mostres, 1,3 GB escrits sense entrebancs.
+
+TRIA UN FORMAT
+• NDJSON — un fitxer per tipus, una mostra per línia
+• CSV — s'obre amb Numbers, Excel o qualsevol altra cosa
+• XML — els mateixos noms d'element que l'exportació integrada de Salut
+• SQLite — totals diaris, a punt per consultar
+
+NOMÉS EL QUE HA CANVIAT
+La primera execució ho llegeix tot. Cada una de després llegeix només el que ha arribat des d'aleshores, i sap què s'ha esborrat, cosa que el format integrat no pot ni expressar. També pots aturar-te en una data en comptes de llegir tota la biblioteca.
+
+QUE S'ENVIÏ TOT SOL
+Apunta a una carpeta WebDAV — Nextcloud o qualsevol altra que el parli — i una còpia surt aproximadament un cop al dia, i s'esborra del telèfon un cop ha arribat. Les exportacions velles es poden reduir a les més recents, perquè una execució completa passa de llarg del gigabyte.
+
+TOTS ELS TIPUS, NO UNA LLISTA CURTA
+Passes, pols, fases del son, entrenaments amb els seus traçats de GPS, electrocardiogrames amb tota la corba de voltatge, pressió arterial guardada en parelles, els anells d'activitat, nutrició, símptomes, audiogrames. Al voltant de 190 menes de mesura, preses del sistema mateix en comptes d'una llista escrita a mà. L'aplicació també pot comprovar quines contenen realment alguna cosa, que per a la majoria de gent és una part petita.
+
+LES TEVES DADES CONTINUEN SENT TEVES
+Sense compte. Sense analítiques. Sense servidor pel mig. L'exportació arriba a Fitxers i va on tu la enviïs: AirDrop, iCloud Drive, o directament a la teva carpeta. La contrasenya viu al clauer.
+
+Requereix iOS 27.

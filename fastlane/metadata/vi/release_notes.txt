@@ -1,0 +1,1 @@
+Các bản xuất có thể xem và xóa ngay trong ứng dụng, và một bản sao có thể được gửi tới máy chủ của bạn mỗi ngày. Nhịp tim nay xuất ra theo nhịp mỗi phút.

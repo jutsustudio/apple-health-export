@@ -1,0 +1,1 @@
+hälsa,healthkit,puls,ekg,träning,säkerhetskopia,webdav,nextcloud,sqlite,xml,arkiv,gps,kalkylblad

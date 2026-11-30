@@ -1,0 +1,1 @@
+Schlaf, Puls, HRV als CSV/JSON

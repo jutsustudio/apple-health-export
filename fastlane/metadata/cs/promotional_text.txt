@@ -1,0 +1,1 @@
+Vestavěný export ze Zdraví u velké knihovny selže. Tahle aplikace čte data po stránkách a uloží vše: spánek, tréninky, tep, EKG. Bez účtu, bez serveru.

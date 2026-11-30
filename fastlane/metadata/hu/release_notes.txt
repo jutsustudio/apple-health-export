@@ -1,0 +1,1 @@
+Az exportok az alkalmazáson belül láthatók és törölhetők, és naponta egyszer másolat mehet a saját szerveredre. A pulzus mostantól percenkénti szívverésben kerül ki.

@@ -1,0 +1,1 @@
+A exportação incorporada da Saúde desiste em bibliotecas grandes. Esta lê os seus dados por páginas e guarda cada amostra: sono, treinos, pulsação, ECG. Sem conta.

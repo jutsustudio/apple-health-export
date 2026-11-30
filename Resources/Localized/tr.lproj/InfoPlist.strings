@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Health Export";
+"NSHealthShareUsageDescription" = "Health Export, saklayacağınız dosyalar olarak yazabilmek için Sağlık verilerinizi okur. Hiçbir yere gönderilmez; dışa aktarım siz taşıyana kadar bu cihazda kalır.";
+"NSHealthUpdateUsageDescription" = "Health Export Sağlık'a asla yazmaz. Yalnızca okur, böylece verilerinizi dosya olarak kaydedebilir.";

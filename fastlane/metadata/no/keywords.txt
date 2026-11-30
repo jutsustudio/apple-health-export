@@ -1,0 +1,1 @@
+helse,healthkit,puls,ekg,trening,sikkerhetskopi,webdav,nextcloud,sqlite,xml,arkiv,gps,regneark,nas

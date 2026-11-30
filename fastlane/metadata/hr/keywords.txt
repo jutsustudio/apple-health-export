@@ -1,0 +1,1 @@
+healthkit,sigurnosna,kopija,podaci,ekg,hrv,trening,sqlite,xml,webdav,nextcloud,arhiva,fitness,gps

@@ -1,0 +1,36 @@
+name: Bug report
+description: Something exported wrong, crashed, or did not send.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom of Settings, or the commit you built from.
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version and device
+      placeholder: iOS 27.1, iPhone 16
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format involved
+      multiple: true
+      options: [NDJSON, CSV, XML, SQLite, WebDAV upload, Not format-specific]
+  - type: textarea
+    id: scale
+    attributes:
+      label: Library size
+      description: Roughly how many years of data, and the size of the export if it got that far. Do not attach health data.

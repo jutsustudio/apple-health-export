@@ -1,0 +1,25 @@
+Sức khỏe đang giữ nhiều năm cuộc đời bạn. Vấn đề là lấy chúng ra.
+
+Bản xuất có sẵn dựng một tệp XML khổng lồ trong một lượt duy nhất, và với thư viện lớn thì tiến trình bị dừng trước khi kịp xong. Thứ trả về đứt ngang giữa câu, thiếu đi phần được ghi sau cùng: thường là giấc ngủ, các buổi tập, độ biến thiên nhịp tim và các vòng hoạt động.
+
+Ứng dụng này đọc cùng dữ liệu đó theo những trang nhỏ và ghi từng trang xuống đĩa ngay lập tức. Bộ nhớ không phình ra, nên kích thước thư viện thôi còn là chuyện phải lo. Một chiếc điện thoại, năm năm rưỡi, 2,8 triệu bản ghi, 1,3 GB được ghi ra trọn vẹn.
+
+CHỌN MỘT ĐỊNH DẠNG
+• NDJSON — mỗi loại một tệp, mỗi dòng một bản ghi
+• CSV — mở được bằng Numbers, Excel hay bất cứ thứ gì khác
+• XML — cùng tên phần tử với bản xuất có sẵn
+• SQLite — tổng theo ngày, sẵn sàng để truy vấn
+
+CHỈ NHỮNG GÌ ĐÃ THAY ĐỔI
+Lần chạy đầu đọc tất cả. Mỗi lần sau chỉ đọc phần mới xuất hiện kể từ đó, và biết những gì đã bị xóa — điều mà định dạng có sẵn thậm chí không diễn đạt nổi. Bạn cũng có thể dừng ở một mốc ngày thay vì đọc cả thư viện.
+
+ĐỂ NÓ TỰ GỬI ĐI
+Trỏ tới một thư mục WebDAV — Nextcloud, hoặc bất cứ thứ gì khác nói được giao thức ấy — và một bản sao lên đường khoảng mỗi ngày một lần, rồi bị xóa khỏi điện thoại khi đã tới nơi. Các bản xuất cũ có thể tỉa lại còn vài bản mới nhất, vì một lượt đầy đủ vượt xa một gigabyte.
+
+MỌI LOẠI, KHÔNG PHẢI MỘT DANH SÁCH CHỌN LỌC
+Số bước, nhịp tim, các giai đoạn giấc ngủ, buổi tập kèm đường GPS, điện tâm đồ gồm cả đường điện thế đầy đủ, huyết áp giữ theo cặp, các vòng hoạt động, dinh dưỡng, triệu chứng, thính lực đồ. Khoảng 190 kiểu đo, lấy từ chính hệ thống thay vì một danh sách viết tay. Ứng dụng còn kiểm tra được loại nào thật sự có dữ liệu, mà với hầu hết mọi người chỉ là một phần nhỏ.
+
+DỮ LIỆU CỦA BẠN VẪN LÀ CỦA BẠN
+Không tài khoản. Không phân tích. Không máy chủ ở giữa. Bản xuất nằm trong ứng dụng Tệp và đi tới nơi bạn gửi: AirDrop, iCloud Drive, hay thẳng vào thư mục của riêng bạn. Mật khẩu sống trong chuỗi khóa.
+
+Cần iOS 27.

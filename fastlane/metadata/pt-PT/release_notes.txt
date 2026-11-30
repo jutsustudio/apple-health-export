@@ -1,0 +1,1 @@
+As exportações veem-se e apagam-se dentro da aplicação, e pode sair uma cópia diária para o seu servidor. A pulsação passa a ser exportada em batimentos por minuto.

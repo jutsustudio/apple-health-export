@@ -1,0 +1,1 @@
+Eksporter kan ses og slettes inne i appen, og en kopi kan sendes til din egen server én gang om dagen. Puls eksporteres nå i slag per minutt.

@@ -1,0 +1,1 @@
+Exporturile se văd și se pot șterge din aplicație, iar o copie poate pleca zilnic către serverul tău. Pulsul se exportă acum în bătăi pe minut.

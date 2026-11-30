@@ -1,0 +1,25 @@
+Kesehatan menyimpan bertahun-tahun hidupmu. Masalahnya adalah mengeluarkannya.
+
+Ekspor bawaan menyusun satu berkas XML raksasa dalam sekali jalan, dan pada pustaka yang besar prosesnya dihentikan sebelum sempat selesai. Yang kembali terputus di tengah kalimat, tanpa apa yang ditulis paling akhir: biasanya tidur, olahraga, variabilitas detak jantung, dan cincin aktivitas.
+
+Aplikasi ini membaca data yang sama dalam halaman-halaman kecil dan langsung menulis tiap halaman ke disk. Memori tidak membengkak, sehingga besarnya pustaka berhenti jadi soal. Satu ponsel, lima setengah tahun, 2,8 juta catatan, 1,3 GB ditulis tanpa tersendat.
+
+PILIH FORMAT
+• NDJSON — satu berkas per jenis, satu catatan per baris
+• CSV — terbuka di Numbers, Excel, atau apa pun yang lain
+• XML — nama elemen yang sama dengan ekspor bawaan app Kesehatan
+• SQLite — total harian, siap dikueri
+
+HANYA YANG BERUBAH
+Jalan pertama membaca semuanya. Setiap jalan berikutnya hanya membaca yang masuk sejak itu, dan tahu apa yang sudah dihapus — sesuatu yang format bawaan bahkan tidak bisa nyatakan. Kamu juga bisa berhenti pada satu tanggal alih-alih membaca seluruh pustaka.
+
+BIAR IA MENGIRIM SENDIRI
+Arahkan ke folder WebDAV — Nextcloud, atau apa pun yang bicara protokol itu — dan satu salinan berangkat kira-kira sekali sehari, lalu terhapus dari ponsel begitu sampai. Ekspor lama bisa dipangkas hingga tersisa beberapa yang terbaru, karena satu jalan penuh jauh melewati satu gigabyte.
+
+SETIAP JENIS, BUKAN DAFTAR PILIHAN
+Langkah, detak jantung, tahap tidur, olahraga beserta jejak GPS-nya, elektrokardiogram termasuk seluruh kurva tegangan, tekanan darah yang disimpan berpasangan, cincin aktivitas, nutrisi, gejala, audiogram. Sekitar 190 macam pengukuran, diambil dari sistemnya sendiri alih-alih daftar yang ditulis tangan. Aplikasi juga bisa memeriksa mana yang benar-benar berisi, yang bagi kebanyakan orang hanya sebagian kecil.
+
+DATAMU TETAP MILIKMU
+Tanpa akun. Tanpa analitik. Tanpa server di tengah. Hasil ekspor mendarat di Files dan pergi ke mana pun kamu kirim: AirDrop, iCloud Drive, atau langsung ke foldermu sendiri. Kata sandi tinggal di gantungan kunci.
+
+Perlu iOS 27.

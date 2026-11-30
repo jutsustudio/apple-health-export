@@ -1,0 +1,1 @@
+Exporte lassen sich in der App sehen und löschen, und eine Kopie kann täglich auf den eigenen Server gehen. Herzfrequenz wird jetzt in Schlägen pro Minute exportiert.

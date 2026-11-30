@@ -1,0 +1,1 @@
+Hasil ekspor bisa dilihat dan dihapus di dalam aplikasi, dan satu salinan bisa dikirim ke servermu sendiri setiap hari. Detak jantung kini diekspor dalam denyut per menit.

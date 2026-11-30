@@ -1,0 +1,25 @@
+W Zdrowiu leżą lata Twojego życia. Problem w tym, żeby je stamtąd wydobyć.
+
+Wbudowany eksport składa jeden ogromny plik XML w jednym przebiegu, a przy dużej bibliotece proces zostaje zatrzymany przed końcem. To, co wraca, urywa się w połowie, a razem z końcówką znika zapisane na końcu: sen, treningi, zmienność tętna, pierścienie aktywności.
+
+Ta aplikacja czyta te same dane małymi stronami i od razu zapisuje każdą na dysk. Pamięć nie rośnie, więc rozmiar biblioteki przestaje mieć znaczenie. Jeden telefon, pięć i pół roku, 2,8 miliona próbek, 1,3 GB bez potknięcia.
+
+WYBIERZ FORMAT
+• NDJSON — plik na typ, próbka na wiersz
+• CSV — otwiera się w Numbers, Excelu i czymkolwiek innym
+• XML — te same nazwy elementów, których używa wbudowany eksport Zdrowia
+• SQLite — dzienne sumy, gotowe do zapytań
+
+TYLKO TO, CO SIĘ ZMIENIŁO
+Pierwsze uruchomienie czyta wszystko. Każde kolejne — tylko to, co pojawiło się od tamtej pory, i wie o usunięciach, których wbudowany format nie potrafi wyrazić. Można też zatrzymać się na dacie.
+
+WYSYŁKA BEZ UDZIAŁU
+Wskaż folder WebDAV — Nextcloud albo cokolwiek innego — a kopia będzie wychodzić mniej więcej raz dziennie i znikać z telefonu, gdy dotrze. Starsze eksporty można ograniczyć do kilku najnowszych: pełny przebieg to grubo ponad gigabajt.
+
+WSZYSTKIE TYPY, NIE WYBRANE
+Kroki, tętno, fazy snu, treningi z trasami GPS, elektrokardiogramy z pełnym przebiegiem napięcia, ciśnienie zachowane parami, pierścienie aktywności, odżywianie, objawy, audiogramy. Około 190 rodzajów pomiarów, wziętych z samego systemu. Aplikacja potrafi też sprawdzić, w których z nich cokolwiek jest — u większości ludzi to niewielka część.
+
+TWOJE DANE ZOSTAJĄ TWOJE
+Bez konta. Bez analityki. Bez serwera pośrodku. Eksport trafia do Plików i idzie tam, gdzie go wyślesz. Hasło leży w pęku kluczy.
+
+Wymaga iOS 27.

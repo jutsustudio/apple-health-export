@@ -1,0 +1,1 @@
+healthkit,sqlite,xml,webdav,nextcloud,archive,history,record,heart,rate,ecg,workout,fitness,gps,sync

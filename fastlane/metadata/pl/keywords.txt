@@ -1,0 +1,1 @@
+healthkit,kopia,zapasowa,dane,ekg,hrv,trening,sqlite,xml,webdav,nextcloud,archiwum,serce,gps,puls

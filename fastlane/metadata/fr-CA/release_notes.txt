@@ -1,0 +1,1 @@
+Les exports se voient et se suppriment dans l’app, et une copie peut partir chaque jour vers votre serveur. Le pouls s’exporte désormais en battements par minute.

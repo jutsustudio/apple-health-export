@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Svaki uzorak, svaka godina",
+      "title": "Sva povijest\n*Zdravlja*",
+      "stats": [
+        {
+          "value": "2,79 mil.",
+          "label": "uzoraka, jedan mobitel"
+        },
+        {
+          "value": "1,3 GB",
+          "label": "zapisano bez rušenja"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "4 formata,\n*jedan* prolaz",
+      "pills": [
+        "Otvara se u tablici",
+        "Spremno za upite"
+      ]
+    },
+    {
+      "eyebrow": "Svi tipovi, ne izbor",
+      "title": "*190* vrsta\nmjerenja",
+      "pills": [
+        "Faze sna",
+        "Zapisi EKG-a",
+        "Puls"
+      ]
+    },
+    {
+      "eyebrow": "Treninzi, rute, prstenovi",
+      "title": "Ništa nije\n*izgubljeno*",
+      "pills": [
+        "GPS rute",
+        "Prstenovi aktivnosti"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Kopija\n*sama od sebe*",
+      "pills": [
+        "Jednom dnevno",
+        "Lozinka u privjesku"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "eyebrow": "Jokainen mittaus, joka vuosi",
+      "title": "Koko historia,\n*tallessa*",
+      "stats": [
+        {
+          "value": "2,79 milj.",
+          "label": "mittausta, yksi puhelin"
+        },
+        {
+          "value": "1,3 Gt",
+          "label": "kirjoitettu, ei kaatumista"
+        }
+      ]
+    },
+    {
+      "eyebrow": "NDJSON · CSV · XML · SQLite",
+      "title": "Neljä muotoa,\n*yhdellä* ajolla",
+      "pills": [
+        "Aukeaa taulukkona",
+        "Valmis kyselyihin"
+      ]
+    },
+    {
+      "eyebrow": "Kaikki tyypit, ei valikoimaa",
+      "title": "*190*\nmittaustyyppiä",
+      "pills": [
+        "Unen vaiheet",
+        "EKG-käyrät",
+        "Syke"
+      ]
+    },
+    {
+      "eyebrow": "Treenit, reitit, renkaat",
+      "title": "Mitään ei jää\n*pois*",
+      "pills": [
+        "GPS-jäljet",
+        "Aktiivisuusrenkaat"
+      ]
+    },
+    {
+      "eyebrow": "WebDAV · Nextcloud · NAS",
+      "title": "Varmuuskopioi\n*itsestään*",
+      "pills": [
+        "Kerran päivässä",
+        "Salasana avainnipussa"
+      ]
+    }
+  ]
+}

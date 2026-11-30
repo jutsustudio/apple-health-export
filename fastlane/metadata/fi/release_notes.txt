@@ -1,0 +1,1 @@
+Viennit näkyvät ja poistuvat sovelluksen sisällä, ja kopio voi lähteä omalle palvelimellesi kerran vuorokaudessa. Syke viedään nyt lyönteinä minuutissa.

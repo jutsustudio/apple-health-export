@@ -1,0 +1,1 @@
+The built-in Health export gives up on large libraries. This one reads your data in pages and keeps every sample: sleep, workouts, heart rate, ECG. No account, no server.

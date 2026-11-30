@@ -1,0 +1,1 @@
+Exporty vidno a dajú sa mazať priamo v aplikácii a kópia môže raz denne odísť na váš server. Tep sa teraz exportuje v tepoch za minútu.

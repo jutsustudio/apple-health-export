@@ -1,0 +1,1 @@
+Dışa aktarımlar uygulamanın içinde görülüp silinebiliyor ve günde bir kez kendi sunucuna kopya gidebiliyor. Nabız artık dakikadaki atış olarak dışa aktarılıyor.

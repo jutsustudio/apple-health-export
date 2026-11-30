@@ -1,0 +1,1 @@
+healthkit,nhịp tim,điện tâm đồ,ecg,tập luyện,huyết áp,cân nặng,gps,webdav,nextcloud,sqlite,xml

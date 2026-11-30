@@ -1,0 +1,1 @@
+healthkit,ชีพจร,คลื่นไฟฟ้าหัวใจ,ออกกำลังกาย,ความดัน,น้ำหนัก,ตาราง,gps,webdav,nextcloud,sqlite,xml

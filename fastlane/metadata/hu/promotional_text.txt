@@ -1,0 +1,1 @@
+A beépített Egészség-export elakad nagy adattárnál. Ez oldalanként olvassa az adatokat, és mindent megtart: alvás, edzések, pulzus, EKG. Fiók és szerver nélkül.

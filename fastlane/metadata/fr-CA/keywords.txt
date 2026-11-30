@@ -1,0 +1,1 @@
+données,fréquence,cardiaque,pouls,électrocardiogramme,entraînement,copie,sécurité,tableur,historique

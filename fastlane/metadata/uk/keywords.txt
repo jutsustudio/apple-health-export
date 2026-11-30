@@ -1,0 +1,1 @@
+healthkit,дані,резервна,копія,екг,hrv,тренування,sqlite,xml,webdav,nextcloud,архів,ритм,gps,крокомір

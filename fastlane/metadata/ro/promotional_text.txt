@@ -1,0 +1,1 @@
+Exportul integrat din Sănătate cedează la biblioteci mari. Aplicația citește datele pe pagini și păstrează tot: somn, antrenamente, puls, ECG. Fără cont, fără server.
